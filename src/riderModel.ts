@@ -105,13 +105,18 @@ const EXTRAS: Record<RiderName, () => Part[]> = {
     { geometry: ring(0.06, 0.022), color: '#b3372f', at: [0.17, 1.16, -0.7] },
     { geometry: tube(0.075, 0.075, 0.02), color: '#f4e3c1', at: [0.06, 1.26, -0.7] },
   ],
-  // Yellow helmet and goggles, short beard, shawl-collar knit sweater.
+  // Black helmet, silver mirrored goggles, face gaiter, black-and-grey jacket, white mittens with a black band.
   Dan: () => [
-    ...beard('#33241b'),
-    ...helmet('#f2bd12'),
-    ...goggles(DARK, '#3f97ee'),
-    ...[-0.29, 0.29].map((x): Part => ({ geometry: ball(0.07), color: SKIN, at: [x, 1.66, 0] })),
-    { geometry: ring(0.21, 0.09), color: '#55575f', at: [0, 1.41, 0], turn: flat },
+    ...helmet('#262830'),
+    ...goggles(DARK, '#c3cedd'),
+    ...gaiter('#2b2e37'),
+    // Pulled right up to the goggles.
+    { geometry: tube(0.298, 0.26, 0.17), color: '#2b2e37', at: [0, 1.6, 0] },
+    ...[-0.34, 0.34].map((x): Part => ({ geometry: box(0.02, 0.07, 0.13), color: WHITE, at: [x, 1.85, -0.04] })),
+    { geometry: ring(0.21, 0.08), color: '#c6c8c6', at: [0, 1.39, 0], turn: flat },
+    { geometry: tube(0.368, 0.39, 0.11), color: '#17181f', at: [0, 0.77, 0] },
+    { geometry: box(0.03, 0.035, 0.2), color: '#17181f', at: [0.29, 1.19, -0.04] },
+    ...[-0.68, 0.68].map((z): Part => ({ geometry: ball(0.135).scale(1, 0.3, 1), color: '#17181f', at: [0, 1.0, z] })),
   ],
 };
 
@@ -127,7 +132,7 @@ function figure(look: Look) {
       { geometry: ball(0.12), color: look.gloves, at: [0, 1.0, s * 0.68] },
     ]),
     { geometry: tube(0.23, 0.38, 0.68), color: look.jacket, at: [0, 1.06, 0] },
-    { geometry: tube(0.325, 0.34, 0.1), color: LEATHER, at: [0, 0.95, 0] },
+    { geometry: tube(0.325, 0.34, 0.1), color: look.belt ?? LEATHER, at: [0, 0.95, 0] },
     { geometry: ball(0.29), color: SKIN, at: [0, 1.68, 0] },
     ...EXTRAS[look.name](),
   ]);

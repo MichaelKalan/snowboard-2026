@@ -73,15 +73,14 @@ const FACES: Record<RiderName, string> = {
     shape('M13 29C13 13 21 7 32 7s19 6 19 22Z', '#e8792b') +
     goggles(INK, '#ffb400'),
   Dan:
-    shoulders('#74767d') +
-    shape('M9 62q2-9 9-11l-3 15H8ZM55 62q-2-9-9-11l3 15h7Z', '#262936') +
-    line('M22 50q10 13 20 0', '#53555d', 6) +
-    ears +
+    shoulders('#c6c8c6') +
+    shape('M7 66C8 56 13 51 20 49L17 66ZM57 66C56 56 51 51 44 49L47 66Z', '#17181f') +
     head +
-    beard('#33241b') +
-    line('M27 42.500q5 3 10 0', '#f4d9c4', 2) +
-    shape('M13 29C13 13 21 7 32 7s19 6 19 22Z', '#f2bd12') +
-    goggles(INK, '#3f97ee'),
+    shape('M16 33h32c0 9-3 15-5 21q-11 5-22 0c-2-6-5-12-5-21Z', '#2b2e37') +
+    line('M24 46q8 3 16 0', '#454956', 2) +
+    shape('M13 29C13 13 21 7 32 7s19 6 19 22Z', '#262830') +
+    line('M20 17l4 4M24 17l-4 4', '#f4f4f1', 2) +
+    goggles(INK, '#c3cedd'),
 };
 
 export function avatarSvg(name: RiderName) {

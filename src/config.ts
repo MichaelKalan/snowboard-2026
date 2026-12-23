@@ -13,6 +13,8 @@ export type Look = {
   gloves: string;
   board: string;
   stripe: string;
+  /** Leather brown when left out. */
+  belt?: string;
 };
 
 // Array order sets the 1–6 keys.
@@ -38,8 +40,8 @@ export const RIDERS: Look[] = [
     boots: '#2a211c', gloves: '#2a211c', board: '#b3372f', stripe: '#f4e3c1',
   },
   {
-    name: 'Dan', accent: '#f2bd12', backdrop: '#c4b0ff', jacket: '#787a82', sleeves: '#2a2d3b', pants: '#3a4a6e',
-    boots: '#2a211c', gloves: '#20222c', board: '#f2c11f', stripe: '#3d3f47',
+    name: 'Dan', accent: '#8bb04a', backdrop: '#ff6b57', jacket: '#c6c8c6', sleeves: '#17181f', pants: '#3a4632',
+    boots: '#17181e', gloves: '#eef0f2', board: '#2b2d35', stripe: '#c9ccd2', belt: '#c6c8c6',
   },
 ];
 
