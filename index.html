@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Lez 2 Alps</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <header id="place" class="place" hidden>
+      <strong></strong>
+      <span></span>
+    </header>
+    <div id="title" class="screen">
+      <h1></h1>
+      <div class="place"><strong></strong><span></span></div>
+      <button>Drop in</button>
+      <p class="keys desktop">
+        <kbd>←</kbd><kbd>→</kbd> steer <i></i> <kbd>Space</kbd> jump <i></i> <kbd>↓</kbd> brake <i></i> <kbd>1–6</kbd>
+        <kbd>Tab</kbd> or click to switch rider
+      </p>
+      <p class="keys phone"><kbd>Swipe</kbd> steer <i></i> <kbd>Tap</kbd> jump <i></i> tap a face to switch rider</p>
+    </div>
+    <div id="done" class="screen" hidden>
+      <h1></h1>
+      <div class="place"><strong></strong><span></span></div>
+      <p class="countdown"></p>
+      <button>Ride again</button>
+    </div>
+    <nav id="crew" hidden></nav>
+    <div id="rotate"><b>⟳</b>Turn your phone sideways</div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
