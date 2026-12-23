@@ -52,7 +52,7 @@ const FACES: Record<RiderName, string> = {
     line('M22 14l2 5M32 12v6M42 14l-2 5', '#4a4f57', 2.500) +
     `<rect x="27" y="2" width="10" height="7" rx="2" fill="${INK}"/>` +
     goggles('#f4f4f1', '#3a4458'),
-  Danna:
+  Dana:
     shape('M32 12C15 12 13 28 12 46l-3 18h46l-3-18C51 28 49 12 32 12Z', '#6d2c22') +
     shoulders('#8f939d') +
     line('M16 55q16 12 32 0', '#ded3bd', 6) +

@@ -1,4 +1,4 @@
-export type RiderName = 'Michael' | 'Rimma' | 'Roman' | 'Danna' | 'Paul' | 'Dan';
+export type RiderName = 'Michael' | 'Rimma' | 'Roman' | 'Dana' | 'Paul' | 'Dan';
 
 export type Look = {
   name: RiderName;
@@ -32,7 +32,7 @@ export const RIDERS: Look[] = [
     boots: '#1c1d24', gloves: '#17181e', board: '#2c3654', stripe: '#8d97b5',
   },
   {
-    name: 'Danna', accent: '#17a8b2', backdrop: '#ffd27a', jacket: '#90949e', sleeves: '#90949e', pants: '#2f3247',
+    name: 'Dana', accent: '#17a8b2', backdrop: '#ffd27a', jacket: '#90949e', sleeves: '#90949e', pants: '#2f3247',
     boots: '#4a3428', gloves: '#3b2c45', board: '#7a3575', stripe: '#1ea7b0',
   },
   {

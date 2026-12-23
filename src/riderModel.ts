@@ -80,7 +80,7 @@ const EXTRAS: Record<RiderName, () => Part[]> = {
     ...[-0.17, 0.17].map((z): Part => ({ geometry: box(0.04, 0.4, 0.07), color: DARK, at: [0.29, 1.19, z], turn: [0, 0, 0.2] })),
   ],
   // Teal helmet with pompom, goggles, long auburn hair, fur-trimmed hood, purple scarf.
-  Danna: () => [
+  Dana: () => [
     { geometry: box(0.11, 0.028, 0.03), color: '#b4505f', at: [0, 1.56, -0.28] },
     { geometry: limb(0.21, 0.4).scale(1.3, 1, 0.65), color: '#6d2c22', at: [0, 1.4, 0.21] },
     ...[-0.26, 0.26].map((x): Part => ({ geometry: limb(0.085, 0.42), color: '#6d2c22', at: [x, 1.45, -0.02] })),
